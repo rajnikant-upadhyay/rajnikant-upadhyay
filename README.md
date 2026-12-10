@@ -1,6 +1,6 @@
 # Hi, I'm Rajnikant Upadhyay 👋
 
-**Post-Doctoral Fellow** · Computational Materials Science Laboratory
+**Post-Doctoral Fellow** · Computational Materials Science Laboratory,
 Department of Materials Science and Engineering, **IIT Kanpur**
 
 I use first-principles calculations (DFT with spin–orbit coupling, Wannier models) to study **topological materials and altermagnets**. My earlier work covers frustrated pyrochlore magnets and metal–organic frameworks.
