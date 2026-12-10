@@ -15,4 +15,4 @@ I use first-principles calculations (DFT with spin–orbit coupling, Wannier mod
 Quantum ESPRESSO · Wannier90 · Python · HPC
 
 ## Links
-[Website](https://rajnikant-upadhyay.github.io) · [Google Scholar](https://scholar.google.com/scholar?q=rajnikant+upadhyay) · [ORCID](https://orcid.org/0000-0002-0921-203X) · [LinkedIn](https://www.linkedin.com/in/rajnikant-upadhyay-7780561b6/)
+[Website](https://rajnikant-upadhyay.github.io) · [Google Scholar](https://scholar.google.com/citations?user=DovMosAAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-0921-203X) · [LinkedIn](https://www.linkedin.com/in/rajnikant-upadhyay-7780561b6/)
